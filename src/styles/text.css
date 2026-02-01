@@ -1,0 +1,47 @@
+h1 {
+  @apply text-gray-50 text-5xl;
+}
+
+h2 {
+  @apply text-gray-50 text-4xl;
+}
+
+h3 {
+  @apply text-gray-50 text-3xl;
+}
+
+h4 {
+  @apply text-gray-50 text-2xl;
+}
+
+h5 {
+  @apply text-gray-50 text-xl;
+}
+
+h6 {
+  @apply text-gray-50 text-lg;
+}
+
+* {
+  @apply text-gray-300 text-base;
+}
+
+span, b, strong, i, em, mark, small, del, ins, sub, sup, u, s {
+  @apply text-gray-400 text-base;
+}
+
+q, cite, dfn, abbr, time {
+  @apply text-amber-400 text-base;
+}
+
+ul, ol, li, dl, dt, dd {
+  @apply text-gray-200 text-base;
+}
+
+a, bdo, bdi {
+  @apply text-cyan-400 text-base;
+}
+
+code, kbd, samp, var, br {
+  @apply text-lime-400 text-base;
+}

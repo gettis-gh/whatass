@@ -1,0 +1,5 @@
+@reference "tailwindcss";
+
+section {
+  @apply w-full h-fit py-12;
+}

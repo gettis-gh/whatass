@@ -1,0 +1,11 @@
+@import './utils.css';
+@import './text.css';
+@import './layout.css';
+
+* { position: relative; }
+
+html, body, #root {
+  height: 100%;
+  width: 100%;
+  background-color: black;
+}
